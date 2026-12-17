@@ -6,6 +6,10 @@ I like software that has to survive contact with the real world. That usually me
 
 Most of my work sits across reverse engineering, automation, and web APIs. I care about the unglamorous parts: edge cases, retries, session state, timing, and the difference between a demo and a tool you can leave running.
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=rust,go,ts,js,cpp&perline=5" alt="Rust, Go, TypeScript, JavaScript, C++" />
+</p>
+
 ## What I do
 
 **Reverse engineering**  
@@ -22,7 +26,13 @@ I design checkout and monitoring bots with a focus on structure and reliability.
 
 ## Languages
 
-I work mainly in:
+<p align="left">
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+</p>
 
 - **Rust** — when performance, safety, and long-running services matter
 - **Go** — for APIs, workers, and tooling that needs to stay simple to deploy
@@ -33,6 +43,4 @@ I pick the language for the job. The important part is that the result is readab
 
 ## Let's talk
 
-I'm open to long-term partnerships, full-time roles, part-time work, and contract projects. If you have something interesting, or just want to compare notes, feel free to reach out.
-
-**Email:** [davidmarek2026@outlook.com](mailto:davidmarek2026@outlook.com)
+I'm open to long-term partnerships, full-time roles, part-time work, and contract projects. If you have something interesting, or just want to compare notes, feel free to reach out on GitHub.
